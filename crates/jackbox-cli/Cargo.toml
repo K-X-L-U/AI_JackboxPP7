@@ -1,0 +1,13 @@
+[package]
+name = "jackbox-cli"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+jackbox-core = { path = "../jackbox-core" }
+jackbox-launcher = { path = "../jackbox-launcher" }
+serde_json = "1"
+tempfile = "3"

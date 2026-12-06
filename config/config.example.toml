@@ -1,0 +1,52 @@
+# Пробный конфиг (trial). Скопируй в config.toml и поправь пути.
+
+[game]
+path = "C:/Games/The Jackbox Party Pack 7 - RU"
+content_backup = "C:/Users/nikit/AppData/Local/ai-jackbox/backups/Quiplash3-content-original"
+family_friendly = false
+adult = true
+
+[llm]
+base_url = "http://127.0.0.1:8080/v1"
+model = "qwen2.5-7b-instruct-q4_k_m"
+temperature = 0.9
+top_p = 0.9
+max_tokens_comment = 55
+context_tokens = 4096
+
+[content]
+# Количество вопросов для пробного пакета. Формат финала проверяется в игре.
+round1_count = 24
+round2_count = 24
+final_count = 8
+min_round1 = 8
+min_round2 = 8
+
+[tts]
+engine = "piper"
+piper_exe = "C:/Users/nikit/AppData/Local/ai-jackbox/tools/piper/piper/piper.exe"
+voice = "C:/Users/nikit/AppData/Local/ai-jackbox/tools/piper/voices/ru_RU-ruslan-medium.onnx"
+output_dir = "C:/Users/nikit/AppData/Local/ai-jackbox/tts"
+volume = 0.9
+sample_rate = 22050
+
+[audio]
+# FMOD — целевой вывод. `external` — отдельный аудиовыход для первого прогона.
+backend = "fmod"
+bus = "bus:/"
+fallback = "external"
+duck_game = false
+
+[telemetry]
+bind = "127.0.0.1:47777"
+format = "jsonl"
+capture_dir = "C:/Users/nikit/AppData/Local/ai-jackbox/captures"
+
+[content_filter]
+allow_profanity = true
+allow_sexual = true
+allow_dark_humor = true
+block_slurs = true
+block_real_people = true
+block_minors = true
+block_illegal = true

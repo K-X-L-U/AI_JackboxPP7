@@ -1,0 +1,33 @@
+# Rust
+/target/
+C:/Users/nikit/AppData/Local/ai-jackbox/target/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data
+data/
+captures/
+backups/
+tts/
+models/
+tools/
+
+# Generated audio
+*.wav
+*.mp3
+*.ogg
+
+# Local config/secrets
+config/config.toml
+.env
+.env.*
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
